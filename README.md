@@ -8,7 +8,7 @@ After deployment, the site will be available at:
 
 - https://coderdeepu.github.io/portfolio/
 
-> Replace portfolio with your actual GitHub repository name (for a user site repo named coderdeepu.github.io, the URL is https://coderdeepu.github.io/).
+> Replace portfolio with your actual GitHub repository name (for a user site repo named coderdeepu.github.io, the URL is https://coderdeepu.github.io/portfolio/).
 
 ## Features
 
